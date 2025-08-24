@@ -1,0 +1,7 @@
+﻿services:
+  bikeapi:
+    image: bikeapi
+    build:
+      context: .
+      dockerfile: BikeApi/Dockerfile
+
